@@ -1,0 +1,121 @@
+/* Global Reset (Recommended) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo / Site Title */
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* NAVIGATION */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+/* Navigation Links */
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Hover Effect */
+nav a:hover {
+  color: #38bdf8;   /* Light blue accent */
+}
+
+#projects {
+  padding: 40px 20px;
+  background-color: #f9fafb;
+  text-align: center;
+}
+
+/* Body Styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+  padding: 20px;
+}
+
+/* ========================= */
+/* TABLET DEVICES (≤ 992px)  */
+/* ========================= */
+@media (max-width: 992px) {
+
+  .projects-container {
+    justify-content: center;
+  }
+
+  .project-card {
+    width: 45%;
+  }
+
+  header {
+    padding: 15px 20px;
+  }
+}
+
+/* ========================= */
+/* MOBILE DEVICES (≤ 768px)  */
+/* ========================= */
+@media (max-width: 768px) {
+
+  /* Stack header content vertically */
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Stack nav links */
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  /* Make project cards full width */
+  .project-card {
+    width: 100%;
+  }
+
+  body {
+    padding: 10px;
+  }
+}
+
+/* ========================= */
+/* SMALL MOBILE (≤ 480px)    */
+/* ========================= */
+@media (max-width: 480px) {
+
+  header h1 {
+    font-size: 1.2rem;
+  }
+
+  nav a {
+    font-size: 0.9rem;
+  }
+
+  .project-card {
+    padding: 15px;
+  }
+}

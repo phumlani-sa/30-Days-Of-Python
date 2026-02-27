@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="Portfolio website of Phumlani Matolengwe, a web developer and data analyst specializing in responsive web design, JavaScript, Power BI, and Python projects. View projects and get in touch.">
+        <link rel="stylesheet" href="styles.css">
+        
+        <title>Website Homepage</title>
+    </head>
+    <body>
+        <header>
+
+            <h1>My Portfolio Website</h1>
+            <nav>
+                <button id="hamburger"
+                        aria-label="Toggle menu"
+                        aria-expanded="false"
+                        aria-controls="nav-links">
+      ☰
+                </button>
+            </nav>
+            <nav role="navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+        <article>
+            <section id="about-me">
+                <h2>About Me</h2>
+                <p></p>
+                <h3>Skills</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>HTML &amp; CSS</li>
+                    <li>JavaScript</li>
+                    <li>Git &amp; GitHub</li>
+                    <li>RESTful APIs</li>
+                    <li>SQL / Databases</li>
+                </ul>
+            </section>
+        </article>
+        <section id="projects">
+            <h2>Projects</h2>
+            <article>
+                <figure>
+                    <img src="" alt="Project 1 screenshot">
+                    <figcaption>Project 1</figcaption>
+                </figure>
+                <p>Project 1 description goes here.</p>
+            </article>
+            <article>
+                <figure>
+                    <img src="" alt="Project 2 screenshot">
+                    <figcaption>Project 2</figcaption>
+                </figure>
+                <p>Project 2 description goes here.</p>
+            </article>
+            <!-- Add more projects as needed -->
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+        <footer>
+         <p>&copy; 2026 Phumlani. All rights reserved.</p>
+        </footer>
+    <script src="script.js"></script>
+    </body>
+</html>
